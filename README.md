@@ -2,6 +2,8 @@
 
 An interactive lesson on the phases of mitosis. It runs in a browser, on a phone, or in a VR headset with hand controllers.
 
+**[Open the lesson](https://danielvr.vercel.app)**
+
 You step through five phases, click any part of the cell for a short explanation, and finish with a five-question quiz. The DNA helix, mitochondria and ATP particles are written directly in Three.js instead of imported as models, and all sound is synthesized with the Web Audio API.
 
 ## Run it
